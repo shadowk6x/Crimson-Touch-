@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/assets/top banner.png" alt="Crimson Touch Banner" width="100%">
+  <img src="docs/assets/Banner.png" alt="Crimson Touch Banner" width="100%">
 </p>
 
 <p align="center">
@@ -13,9 +13,9 @@
 <p align="center">
   <h1 align="center">Crimson Touch</h1>
 
-  *Anilist Tracker + Anime & Manga Reader*  
-Built fully in *Kotlin* • Lightweight • No content hosting.</b><br>
-  <i>Track • Discover • Immerse</i>
+*Anime, Manga & More.*  
+Built fully in *Kotlin* • No content hosting • Powered by Anilist.</b><br>
+  <i>Track • Discover • Enjoy</i>
 </p>
 
 ---
