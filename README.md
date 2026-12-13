@@ -30,7 +30,7 @@ Built fully in *Kotlin* • No content hosting • Powered by Anilist.</b><br>
 It lets you track your Anilist library, browse and read manga, and watch anime episodes — all without hosting any content itself.
 
 - **Library**: Your library, reading history, and settings stay safely on your device with zero telemetry.
-- **Encrypted Security**: Account credentials and API tokens are secured via Android Keystore hardware-backed encryption.
+- **Encrypted Security**: Account credentials and API tokens are secured via Android Keystore encryption.
 - **AniList Integration**: Seamlessly syncs with your AniList account for list management and progress updates.
 
 > **Important Disclaimer**  
