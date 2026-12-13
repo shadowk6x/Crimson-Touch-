@@ -7,8 +7,7 @@
 ---
 
 > [!NOTE]
-> **Summary**: Crimson Touch is a client-only, open-source application. **We do not operate developer servers, collect personal data, run analytics, or track your activity.** All your library data and preferences stay local to your device.
-
+> **Summary**: Crimson Touch is a client-only, open-source application. We do not operate our own backend servers or use analytics, advertising trackers, or background telemetry. App preferences, library data, and progress are stored locally on your device. The app communicates directly with third-party services when their features are used. Diagnostic logs may be transmitted to Firebase only with the user's explicit consent, if crash-report submission is enabled.
 ---
 
 ## 1. Information Stored Locally on Your Device
@@ -54,10 +53,16 @@ Crimson Touch supports modular third-party extension repositories for media play
 
 ## 4. Data Security, Analytics & Monetization
 
-* 🚫 **Zero Analytics / Telemetry**: No background tracking scripts, Google Analytics, Firebase analytics, or ad SDKs.
-* 🚫 **No Data Selling**: We do not collect, trade, monetise, or sell any user information.
-* 🔐 **Hardware Security**: Sensitive tokens use Android Keystore encryption.
+*  **NO Analytics / Advertising**: No background tracking scripts, Google Analytics, Firebase analytics, or ad SDKs.
+*  **No Data Selling**: We do not collect, trade, monetise, or sell any user information.
+*  **Hardware Security**: Sensitive tokens use Android Keystore encryption.
 
+# AniList Authentication & Token Security
+
+* **Encrypted Local Storage:** AniList access tokens are encrypted on the Android device using Android Keystore-backed cryptographic protection.
+* **AniList Security:** Authentication and API requests are handled through AniList's services, subject to AniList's own security practices and policies.
+* **No Developer-Operated Token Server:** Crimson Touch does not operate its own backend server to store or process AniList credentials.
+* **Token Usage:** Tokens are used to authenticate requests to AniList API endpoints for supported account features.
 ---
 
 ## 5. Children's Privacy & Content Filtering
