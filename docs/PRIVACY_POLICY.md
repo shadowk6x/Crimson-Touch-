@@ -21,7 +21,7 @@ Crimson Touch operates on a **local-first architecture**. All app data remains s
 | **OAuth Credentials** | Android Keystore | AniList access tokens encrypted via hardware-backed encryption. |
 | **Incognito Mode** | Memory Only | Prevents logging of history or progress during active incognito sessions. |
 | **Exported Backups** | User Selected Directory | JSON backups created manually by the user; never auto-uploaded anywhere. |
-| **Crash Reports** | Local Device Storage | Local diagnostic logs stored only for user review; Gets auto-sent to Firebase of developer, only by user permission or wants to. |
+| **Crash Reports** | Local Device Storage | Diagnostic logs stored locally. They're transmitted to crash report submission. No crash reports are automatically uploaded without consent.|
 
 ---
 
