@@ -1,6 +1,6 @@
 # Crimson Touch Privacy Policy
 
-**Effective Date:** November 22, 2026  
+**Effective Date:** December 14, 2026  
 **License:** GNU General Public License v3.0 (GPL-3.0)  
 **App Version:** 1.0.0 (Open Source)
 
