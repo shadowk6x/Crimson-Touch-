@@ -1,6 +1,6 @@
-# 🔌 Crimson Touch Third-Party Service Disclosure
+# Crimson Touch Third-Party Service Disclosure
 
-**Effective Date:** November 22, 2026  
+**Effective Date:** December 14, 2026  
 **License:** GNU General Public License v3.0 (GPL-3.0)  
 **App:** Crimson Touch (Open Source)
 
@@ -11,7 +11,7 @@
 
 ---
 
-## 📊 1. Primary Tracking & Catalogue Service
+## 1. Primary Tracking & Catalogue Service
 
 | Service | Purpose & Function | Data Flow & Policy |
 | :--- | :--- | :--- |
@@ -21,7 +21,7 @@
 
 ---
 
-## 📦 2. Default Extension Repositories
+## 2. Default Extension Repositories
 
 Crimson Touch includes pre-configured repository index links during initial setup for user convenience:
 
@@ -38,7 +38,7 @@ Crimson Touch includes pre-configured repository index links during initial setu
 
 ---
 
-## 🛠️ 3. Utility & Enhancement Services
+## 3. Utility & Enhancement Services
 
 | Service | Purpose in App | Execution Details |
 | :--- | :--- | :--- |
@@ -47,8 +47,8 @@ Crimson Touch includes pre-configured repository index links during initial setu
 
 ---
 
-## 🛡️ 4. Architecture & Operational Boundaries
+## 4. Architecture & Operational Boundaries
 
-* 💻 **Original Codebase**: Crimson Touch is built independently from the ground up. We did **not** copy any other project's codebase.
-* 🌐 **No Developer Servers**: Crimson Touch operates without central developer servers, proxies, or telemetry collection.
-* 📺 **No Media Hosting**: Crimson Touch does **not** host, upload, or store video streams, manga files, or images. All media content is loaded dynamically from third-party sources selected by the user.
+* **Original Codebase**: Crimson Touch is built independently from the ground up. We did **not** copy any other project's codebase.
+* **No Developer Servers**: Crimson Touch operates without central developer servers, proxies, or telemetry collection.
+* **No Media Hosting**: Crimson Touch does **not** host, upload, or store video streams, manga files, or images. All media content is loaded dynamically from third-party sources selected by the user.
