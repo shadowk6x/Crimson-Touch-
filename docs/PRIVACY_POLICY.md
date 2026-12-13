@@ -1,4 +1,4 @@
-# 🛡️ Crimson Touch Privacy Policy
+# Crimson Touch Privacy Policy
 
 **Effective Date:** November 22, 2026  
 **License:** GNU General Public License v3.0 (GPL-3.0)  
@@ -11,7 +11,7 @@
 
 ---
 
-## 🗄️ 1. Information Stored Locally on Your Device
+## 1. Information Stored Locally on Your Device
 
 Crimson Touch operates on a **local-first architecture**. All app data remains strictly on your Android device:
 
@@ -21,11 +21,11 @@ Crimson Touch operates on a **local-first architecture**. All app data remains s
 | **OAuth Credentials** | Android Keystore | AniList access tokens encrypted via hardware-backed encryption. |
 | **Incognito Mode** | Memory Only | Prevents logging of history or progress during active incognito sessions. |
 | **Exported Backups** | User Selected Directory | JSON backups created manually by the user; never auto-uploaded anywhere. |
-| **Crash Reports** | Local Device Storage | Local diagnostic logs stored only for user review; never auto-sent. |
+| **Crash Reports** | Local Device Storage | Local diagnostic logs stored only for user review; Gets auto-sent to Firebase of developer, only by user permission or wants to. |
 
 ---
 
-## 🌐 2. Third-Party API Integrations
+## 2. Third-Party API Integrations
 
 Crimson Touch communicates directly with trusted third-party APIs to deliver tracking and playback features:
 
@@ -40,7 +40,7 @@ Crimson Touch communicates directly with trusted third-party APIs to deliver tra
 
 ---
 
-## 🔌 3. Third-Party Extension Repositories & External Sources
+## 3. Third-Party Extension Repositories & External Sources
 
 Crimson Touch supports modular third-party extension repositories for media playback and reading. Two default repository indexes (**Keiyoushi** and **Yuzono Anime**) are pre-configured for user convenience.
 
@@ -52,7 +52,7 @@ Crimson Touch supports modular third-party extension repositories for media play
 
 ---
 
-## 🔒 4. Data Security, Analytics & Monetization
+## 4. Data Security, Analytics & Monetization
 
 * 🚫 **Zero Analytics / Telemetry**: No background tracking scripts, Google Analytics, Firebase analytics, or ad SDKs.
 * 🚫 **No Data Selling**: We do not collect, trade, monetise, or sell any user information.
@@ -60,13 +60,13 @@ Crimson Touch supports modular third-party extension repositories for media play
 
 ---
 
-## 👶 5. Children's Privacy & Content Filtering
+## 5. Children's Privacy & Content Filtering
 
 Crimson Touch is not directed at children under the age of 13. Adult/NSFW content filters are built into the app settings. Compliance with local content laws and age limits rests with third-party source providers and the user.
 
 ---
 
-## 🗑️ 6. Your Data Rights & Control
+## 6. Your Data Rights & Control
 
 You retain 100% control over your data:
 * **Disconnect Accounts**: Unlink your AniList account anytime in settings to delete cached credentials.
@@ -75,7 +75,7 @@ You retain 100% control over your data:
 
 ---
 
-## 📮 7. Contact & Open Source Transparency
+## 7. Contact & Open Source Transparency
 
 Crimson Touch is developed independently by a single developer and released transparently to the community.
 
