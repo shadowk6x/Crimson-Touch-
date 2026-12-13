@@ -57,7 +57,7 @@ Crimson Touch supports modular third-party extension repositories for media play
 *  **No Data Selling**: We do not collect, trade, monetise, or sell any user information.
 *  **Hardware Security**: Sensitive tokens use Android Keystore encryption.
 
-# AniList Authentication & Token Security
+## AniList Authentication & Token Security
 
 * **Encrypted Local Storage:** AniList access tokens are encrypted on the Android device using Android Keystore-backed cryptographic protection.
 * **AniList Security:** Authentication and API requests are handled through AniList's services, subject to AniList's own security practices and policies.
