@@ -1,0 +1,21 @@
+{
+  "items": [
+    {
+      "id": "blender-open-movies",
+      "title": { "userPreferred": "Blender Open Movies", "english": "Blender Open Movies" },
+      "format": "SERIES",
+      "status": "FINISHED",
+      "description": "A small sample catalog of openly licensed Blender Foundation short films.",
+      "episodes": 3
+    },
+    {
+      "id": "one-piece-match-fixture",
+      "anilistId": 21,
+      "title": { "userPreferred": "ONE PIECE", "english": "One Piece", "romaji": "One Piece" },
+      "format": "TV",
+      "status": "RELEASING",
+      "description": "AniList match fixture for testing provider title matching; it has no sample video episodes.",
+      "episodes": 0
+    }
+  ]
+}

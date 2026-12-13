@@ -1,0 +1,14 @@
+{
+  "byEpisodeId": {
+    "big-buck-bunny": [
+      { "uri": "https://media.w3.org/2010/05/sintel/trailer.mp4", "mimeType": "video/mp4", "quality": "Sintel MP4 test" },
+      { "uri": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8", "mimeType": "application/vnd.apple.mpegurl", "quality": "Adaptive HLS" }
+    ],
+    "tears-of-steel": [
+      { "uri": "https://media.w3.org/2010/05/sintel/trailer.mp4", "mimeType": "video/mp4", "quality": "Sintel MP4 test" }
+    ],
+    "sintel": [
+      { "uri": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8", "mimeType": "application/vnd.apple.mpegurl", "quality": "HLS test source" }
+    ]
+  }
+}

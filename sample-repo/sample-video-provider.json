@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "sample.openmovies",
+  "name": "Sample Open Movies",
+  "version": "1.0.0",
+  "type": "ANIME",
+  "baseUrl": "http://127.0.0.1:8765",
+  "operations": {
+    "SEARCH_ANIME": { "path": "/videos-search.json", "parameter": "q" },
+    "ANIME_DETAILS": { "path": "/videos-details.json", "parameter": "id" },
+    "EPISODES": { "path": "/videos-episodes.json", "parameter": "mediaId" },
+    "RESOLVE_SOURCE": { "path": "/videos-sources.json", "parameter": "episodeId" }
+  }
+}

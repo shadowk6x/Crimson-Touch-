@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <exclude domain="sharedpref" path="crimson_anilist_credentials.xml" />
+    <exclude domain="sharedpref" path="crimson_simkl_credentials.xml" />
+    <exclude domain="sharedpref" path="crimson_management_credentials.xml" />
+    <exclude domain="sharedpref" path="crimson_touch_app_lock.xml" />
+</full-backup-content>

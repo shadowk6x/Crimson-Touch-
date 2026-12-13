@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "478058833213",
+    "project_id": "crimson-touch",
+    "storage_bucket": "crimson-touch.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:478058833213:android:2739c387a33673e1d45154",
+        "android_client_info": {
+          "package_name": "com.crimson.touch"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDbt_9GdwU0FdPn8va8OaSg6ABH-3EE52w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

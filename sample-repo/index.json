@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "extensions": [
+    {
+      "id": "sample.openmovies",
+      "name": "Sample Open Movies",
+      "version": "1.0.0",
+      "description": "A declarative HTTP GET provider backed by recorded open movie catalog data.",
+      "type": "ANIME",
+      "packageUrl": "http://127.0.0.1:8765/sample-video-provider.json"
+    }
+  ]
+}

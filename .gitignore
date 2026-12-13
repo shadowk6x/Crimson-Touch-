@@ -1,0 +1,29 @@
+# Gradle and build outputs
+.gradle/
+.gradle-home/
+**/build/
+.tmp/
+.native/
+.kotlin/
+__pycache__/
+*.py[cod]
+
+# Local machine configuration
+local.properties
+**/local.properties
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+
+# Signing keys and local secrets
+*.jks
+*.keystore
+.env
+.env.*
+!.env.example
+secrets.properties
+api*.properties
+*secrets*.properties
+*.pem
